@@ -81,7 +81,7 @@ Nationally, 91.0% of women aged 15 to 44 live within 30 minutes of a delivering 
 | Rural women | 5.0% | 13.3% | 4.1% |
 | Frontier women | 34.1% | 53.4% | 33.9% |
 
-In 556 rural or frontier counties, most women live more than an hour from a perinatal treatment facility. In 108 counties, most women live more than an hour from all three care types. These 108 are all rural or frontier, and most are very small: 101 are frontier, and 67 have fewer than 500 women aged 15 to 44.
+In 556 rural or frontier counties, most women live more than an hour from a perinatal treatment facility. In 108 counties, most women live more than an hour from all three care types. Most are very small: 101 are frontier, 6 are rural, and 1 is metropolitan (Kalawao County, Hawaii, with 7 women aged 15 to 44); 67 have fewer than 500 women aged 15 to 44.
 
 In a check against OSRM, an open-source routing engine running on the same OpenStreetMap roads, the median time ratio was 0.99, and 99.1% of trips fell on the same side of the 60-minute cutoff. This confirms the routing computation, not the road map itself.
 
