@@ -2,6 +2,13 @@
 
 *Plain-language summary: what changed, and when. Each release on Zenodo matches one entry here.*
 
+## v0.1.1 (2026-12-29)
+
+Text corrections only. No data, drive times, or figures changed; files built for v0.1.0 keep that version label.
+
+- README, TALK_TRACK, and preprint: of the 108 counties where most women live more than an hour from all three care types, 101 are frontier, 6 are rural, and 1 is metropolitan (Kalawao County, HI, 7 women). v0.1.0 said all were rural or frontier.
+- Preprint: the AI statement now says that Claude also assisted with drafting and editing the text.
+
 ## v0.1.0 (released 2026-11-13; DOI 10.5281/zenodo.24206837)
 
 ### Changes made after the author's review, 2026-11-13

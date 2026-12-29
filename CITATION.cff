@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use these drive-time measures, please cite them as below. Each release has its own DOI on Zenodo."
 type: dataset
 title: "Rural and Frontier Perinatal Care Access Layer: County Drive-Time Measures to Perinatal Care Service Types"
-version: "0.1.0"
-doi: "10.5281/zenodo.24206837"
+version: "0.1.1"
+doi: "10.5281/zenodo.24206836"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24206837"
-    description: "This version (v0.1.0)"
+    description: "Version 0.1.0"
   - type: doi
     value: "10.5281/zenodo.24206836"
     description: "All versions (concept DOI)"
-date-released: "2026-11-13"
+date-released: "2026-12-29"
 authors:
   - family-names: "Emesobum"
     given-names: "Munachimso A."
